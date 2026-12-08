@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nombre": "Cemento", "precio": 8500, "stock": 25 },
+  { "id": 2, "nombre": "Cal", "precio": 4200, "stock": 18 },
+  { "id": 3, "nombre": "Arena", "precio": 3500, "stock": 0 },
+  { "id": 4, "nombre": "Ladrillos", "precio": 220, "stock": 150 },
+  { "id": 5, "nombre": "Hierro", "precio": 12000, "stock": 12 }
+]
